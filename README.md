@@ -167,7 +167,6 @@ Each round presents different evidence and challenges participants to connect cl
 ```text
 DARKBYTE/
 ├── index.html          # Main investigation page
-├── login.html          # Team login / registration page
 ├── style.css           # Website styling
 ├── script.js           # Investigation rounds and submission logic
 └── README.md           # Project documentation
@@ -189,4 +188,21 @@ DARKBYTE/
 - Improve investigation progress tracking.
 - Introduce additional mystery challenges.
 
+---
+
+## 👩‍💻 Developed By
+
+**Divyalakshmi**
+Department of MCA  
+Vivekananda College of Engineering and Technology, Puttur
+
+**Event:** XPLORE  
+**Organized by:** Team Technova  
+**Association:** Ankuram Association
+
+---
+
 *Every clue has a secret. Every second matters. Every suspect has a story.*
+## 📄 License
+
+This project is licensed under the MIT License.
