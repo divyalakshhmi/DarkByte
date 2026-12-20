@@ -203,6 +203,7 @@ Vivekananda College of Engineering and Technology, Puttur
 ---
 
 *Every clue has a secret. Every second matters. Every suspect has a story.*
+
 ## 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
