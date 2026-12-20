@@ -18,7 +18,7 @@
 - [Project Structure](#-project-structure)
 - [Project Objectives](#-project-objectives)
 - [Future Enhancements](#-future-enhancements)
-
+- [License](#-license)
 ---
 
 ## 🌟 Overview
