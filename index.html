@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Crime Scene | The Zero-Day Mystery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Netlify Form Detection -->
+  <form name="digitalassociationd"
+        method="POST"
+        data-netlify="true"
+        netlify-honeypot="bot-field"
+        hidden>
+
+    <input type="hidden" name="form-name" value="digitalassociationd">
+
+    <input name="bot-field">
+
+    <input name="teamName">
+    <input name="member1">
+    <input name="member2">
+
+    <textarea name="round1"></textarea>
+    <textarea name="round2"></textarea>
+    <textarea name="round3"></textarea>
+    <textarea name="round4"></textarea>
+    <textarea name="round5"></textarea>
+    <textarea name="round6"></textarea>
+    <textarea name="round7"></textarea>
+
+    <textarea name="finalVerdict"></textarea>
+
+    <input name="submittedAt">
+    <input name="status">
+
+  </form>
+
+
+  <!-- Header -->
+  <header class="topbar">
+
+    <div class="brand">DIGITAL CRIME SCENE</div>
+
+   
+
+  </header>
+
+
+  <main class="container">
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+      <p class="eyebrow">CLASSIFIED CASE FILE · NO. 001</p>
+
+      <h1>
+        THE ZERO-DAY
+        <br>
+        <span>MYSTERY</span>
+      </h1>
+
+      <p class="tagline">
+        Every clue has a secret. Every second matters.
+        Every suspect has a story.
+      </p>
+
+      <div class="case-status">
+        CASE STATUS: OPEN
+      </div>
+
+    </section>
+
+
+    <!-- Team Registration -->
+    <section class="panel">
+
+      <h2>01 / Team Registration</h2>
+
+      <div class="field-grid">
+
+        <label>
+          Team Name
+          <input
+            id="teamName"
+            type="text"
+            placeholder="Enter team name"
+            maxlength="60"
+            required>
+        </label>
+
+        <label>
+          Member 1
+          <input
+            id="member1"
+            type="text"
+            placeholder="First participant"
+            maxlength="60"
+            required>
+        </label>
+
+        <label>
+          Member 2
+          <input
+            id="member2"
+            type="text"
+            placeholder="Second participant"
+            maxlength="60"
+            required>
+        </label>
+
+      </div>
+
+    </section>
+
+
+    <!-- Case Brief -->
+    <section class="panel case-brief">
+
+      <h2>02 / Case Brief</h2>
+
+      <p>
+        PROJECT ORBIT, an important digital submission,
+        has disappeared from the shared project folder.
+      </p>
+
+      <p>
+        The records show conflicting badge activity,
+        unusual timestamps and suspicious file movement.
+      </p>
+
+      <p>
+        Your mission is to examine the evidence, connect
+        the timeline, identify contradictions and submit
+        your final explanation.
+      </p>
+
+      <p class="warning">
+        IMPORTANT: The owner of an access card may not
+        necessarily be the person using it.
+      </p>
+
+    </section>
+
+
+   <!-- Suspects -->
+<section class="panel">
+  <h2>03 / Suspect Records</h2>
+
+  <div class="suspect-grid">
+
+    <div class="suspect">
+      <strong>ARJUN</strong>
+      <span>Badge: B-11</span>
+      <span>Workstation: PC-01</span>
+      <small>Team Leader</small>
+    </div>
+
+    <div class="suspect">
+      <strong>DEV</strong>
+      <span>Badge: B-23</span>
+      <span>Workstation: PC-03</span>
+      <small>Backend Developer</small>
+    </div>
+
+    <div class="suspect">
+      <strong>MIRA</strong>
+      <span>Badge: B-17</span>
+      <span>Workstation: PC-02</span>
+      <small>UI Designer</small>
+    </div>
+
+    <div class="suspect">
+      <strong>KABIR</strong>
+      <span>Badge: B-29</span>
+      <span>Workstation: PC-04</span>
+      <small>Coordinator</small>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- Seven Investigation Rounds -->
+    <section class="panel">
+
+      <h2>04 / Evidence Room</h2>
+
+      <p class="section-note">
+        Seven investigation challenges await you.
+        Examine every clue before submitting your answers.
+      </p>
+
+      <div id="roundsContainer">
+
+        <!-- JavaScript will display all seven rounds here -->
+
+      </div>
+
+    </section>
+
+
+    <!-- Final Verdict -->
+    <section class="panel final-panel">
+
+      <h2>05 / Final Detective Verdict</h2>
+
+      <p>
+        You have examined all seven evidence files.
+        Now present your final conclusion.
+      </p>
+
+      <label>
+        Who is responsible for the suspicious file movement?
+        <textarea
+          id="finalVerdict"
+          placeholder="Enter your final answer..."
+          rows="3"></textarea>
+      </label>
+
+      <label class="agreement">
+
+        <input type="checkbox" id="confirmAnswers">
+
+        We confirm that these are our team's final answers.
+
+      </label>
+
+      <button
+        id="submitButton"
+        class="submit-button"
+        type="button">
+
+        SUBMIT FINAL EVIDENCE
+
+      </button>
+
+      <p id="message" role="status" aria-live="polite"></p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+      DIGITAL CRIME SCENE · THE ZERO-DAY MYSTERY
+
+      <br>
+
+      <span>AUTHORIZED INVESTIGATION ONLY</span>
+
+    </footer>
+
+  </main>
+
+</body>
+</html>
